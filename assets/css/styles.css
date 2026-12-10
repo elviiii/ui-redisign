@@ -1,11 +1,4 @@
-/* ==========================================================================
-   National Museums of Kenya — redesign concept
-   Design system: "The Archive"
-   Type: Fraunces (display) + Instrument Sans (body)
-   Palette: forest green, terracotta, ochre, sand, ink
-   ========================================================================== */
 
-/* 1. Tokens ---------------------------------------------------------------- */
 :root {
   --ink: #19150f;
   --ink-soft: #4b4438;
