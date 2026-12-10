@@ -1,4 +1,4 @@
-# museums.or.ke — redesign prototype
+# museums.or.ke  redesign prototype
 
 A fast, self-contained redesign of the **National Museums of Kenya** website.
 `museum.or.ke` currently shows a suspended-hosting page, so this prototype is
